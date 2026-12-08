@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 450" fill="none">
+  <rect width="300" height="450" fill="#111827" />
+  <rect x="16" y="16" width="268" height="418" rx="12" stroke="#1F2937" stroke-width="2" stroke-dasharray="8 8" />
+  <circle cx="150" cy="190" r="38" fill="#1F2937" />
+  <path d="M138 174L168 190L138 206V174Z" fill="#6B7280" />
+  <text x="150" y="262" text-anchor="middle" fill="#9CA3AF" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600">
+    No Poster Available
+  </text>
+  <text x="150" y="286" text-anchor="middle" fill="#6B7280" font-family="Inter, Arial, sans-serif" font-size="12">
+    CineWorld Movie Explorer
+  </text>
+</svg>
